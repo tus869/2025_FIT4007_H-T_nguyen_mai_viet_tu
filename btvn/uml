@@ -1,0 +1,60 @@
+bai 1
++--------------------+
+|      Course        |
++--------------------+
+| - tenMon: String   |
+| - soTinChi: int    |
++--------------------+
+| + Course(ten:String, tin:int) |
+| + getTenMon(): String         |
+| + setTenMon(ten:String): void |
+| + getSoTinChi(): int          |
+| + setSoTinChi(tin:int): void  |
+| + inThongTin(): void          |
++--------------------+
+
+
++-----------------------------------+
+|             Student               |
++-----------------------------------+
+| - maSV: String                    |
+| - hoTen: String                   |
+| - dsMonHoc: ArrayList<Course>     |
++-----------------------------------+
+| + Student(ma:String, ten:String)  |
+| + getMaSV(): String               |
+| + setMaSV(ma:String): void        |
+| + getHoTen(): String              |
+| + setHoTen(ten:String): void      |
+| + themMonHoc(mon: Course): void   |
+| + inDanhSachMon(): void           |
++-----------------------------------+
+
+bai 2
++----------------------+
+|       Player         |
++----------------------+
+| - hoTen: String      |
+| - viTri: String      |
++----------------------+
+| + Player(ten:String, viTri:String) |
+| + getHoTen(): String               |
+| + setHoTen(ten:String): void       |
+| + getViTri(): String               |
+| + setViTri(viTri:String): void     |
+| + inThongTin(): void               |
++----------------------+
+
+
++--------------------------------+
+|            Team                |
++--------------------------------+
+| - tenDoi: String               |
+| - dsCauThu: ArrayList<Player>  |
++--------------------------------+
+| + Team(ten:String)             |
+| + getTenDoi(): String          |
+| + setTenDoi(ten:String): void  |
+| + themCauThu(p: Player): void  |
+| + inThongTinDoi(): void        |
++--------------------------------+
